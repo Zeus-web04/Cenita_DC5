@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-app: #f3f7fb;
+    --text-main: #0f172a;
+    --text-soft: #475569;
+    --line-soft: #d9e2ec;
+    --card-bg: #ffffff;
+    --primary: #0f7ae5;
+    --primary-strong: #0759b6;
+    --success: #059669;
+  }
+
+  html,
+  body {
+    background: radial-gradient(circle at top right, #e0f2fe 0%, #f3f7fb 38%, #f8fafc 100%);
+    color: var(--text-main);
+    font-family: 'Manrope', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .market-shell {
+    @apply min-h-screen;
+  }
+
+  .market-container {
+    @apply mx-auto max-w-7xl px-6;
+  }
+
+  .market-card {
+    @apply rounded-2xl border border-slate-200/70 bg-white/90 shadow-[0_10px_30px_-20px_rgba(15,23,42,0.45)] backdrop-blur;
+  }
+
+  .market-btn {
+    @apply inline-flex items-center justify-center rounded-xl px-5 py-2.5 font-semibold transition;
+  }
+
+  .market-btn-primary {
+    @apply market-btn bg-sky-600 text-white hover:bg-sky-700;
+  }
+
+  .market-btn-dark {
+    @apply market-btn bg-slate-900 text-white hover:bg-slate-700;
+  }
+
+  .market-btn-soft {
+    @apply market-btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50;
+  }
+
+  .market-input {
+    @apply w-full rounded-xl border border-slate-300 bg-white/90 p-3 outline-none ring-0 transition focus:border-sky-500 focus:ring-2 focus:ring-sky-200;
+  }
+}
